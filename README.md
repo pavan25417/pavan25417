@@ -13,6 +13,7 @@ I'm a **software engineer with a security background**: I build full-stack appli
 |---|---|---|
 | [ssh-bruteforce-detector](https://github.com/pavan25417/ssh-bruteforce-detector) | Finds brute-force attacks, username enumeration and logins-after-failures in Linux auth logs | Python |
 | [port-scanner](https://github.com/pavan25417/port-scanner) | Multithreaded TCP port scanner with banner grabbing and risky-service warnings | Python, sockets |
+| [breach-checker](https://github.com/pavan25417/breach-checker) | Checks passwords against 900M+ breached passwords via HIBP k-anonymity, plus strength analysis | Python |
 
 ### 🧩 Other projects
 | Project | What it does | Tech |
