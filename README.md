@@ -21,6 +21,12 @@ I build full-stack web applications and security tooling, and I care about both 
 - Every repository here runs automated **code scanning, secret scanning and dependency alerts**
 - Currently learning: network security, Linux, OWASP Top 10, SOC fundamentals
 
+### Publication
+
+**secRNNlong: Malicious Code Classification Using RNNs with LSTM and Transformers for Improved Cybersecurity**
+IEEE AIBThings 2026 · [DOI: 10.1109/AIBThings71029.2026.11771224](https://doi.org/10.1109/AIBThings71029.2026.11771224)
+Co-author. I worked on data preparation and building the deep-learning models for malware classification on the EMBER dataset.
+
 ### Security projects
 
 | Project | Description | Stack |
