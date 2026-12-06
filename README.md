@@ -8,7 +8,13 @@ I'm a **software engineer with a security background**: I build full-stack appli
 - 💼 Previously: Full Stack Development Intern at Nexus Info
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/pavan-manideep-reddy/)
 
-### 🧩 Projects
+### 🛡️ Security projects
+| Project | What it does | Tech |
+|---|---|---|
+| [ssh-bruteforce-detector](https://github.com/pavan25417/ssh-bruteforce-detector) | Finds brute-force attacks, username enumeration and logins-after-failures in Linux auth logs | Python |
+| [port-scanner](https://github.com/pavan25417/port-scanner) | Multithreaded TCP port scanner with banner grabbing and risky-service warnings | Python, sockets |
+
+### 🧩 Other projects
 | Project | What it does | Tech |
 |---|---|---|
 | [cold-call-screen](https://github.com/pavan25417/cold-call-screen) | The screen a caller keeps open during a cold call | JavaScript |
