@@ -33,6 +33,7 @@ I build full-stack web applications and security tooling, and I care about both 
 
 | Project | Description | Stack |
 |:--|:--|:--|
+| [**EventHub**](https://github.com/pavan25417/EventHub) | College club events platform, published after a security review that fixed 10 issues (upload RCE, IDOR, XSS, hardcoded secrets) | PHP · MySQL · Docker |
 | [**cold-call-screen**](https://github.com/pavan25417/cold-call-screen) | Live call guide and CRM log for B2B sales callers, with AI call summaries · [demo](https://cold-call-screen-sand.vercel.app) | React · Node.js · Supabase · Gemini |
 | [**clara-agent-automation**](https://github.com/pavan25417/clara-agent-automation) | Pipeline that turns call transcripts into a versioned AI voice-agent configuration | Python |
 | [**expense-ai**](https://github.com/pavan25417/expense-ai) | Landing page and front-end prototype for an AI expense tracker | Next.js · TypeScript · Tailwind |
@@ -44,6 +45,7 @@ I build full-stack web applications and security tooling, and I care about both 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
 
 **Web**&nbsp;
@@ -54,6 +56,7 @@ I build full-stack web applications and security tooling, and I care about both 
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
 **Data &amp; Cloud**&nbsp;
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
