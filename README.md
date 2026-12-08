@@ -1,8 +1,4 @@
-<h1 align="center">Pavan Manideep Reddy B</h1>
-
-<p align="center">
-  Software engineer &nbsp;·&nbsp; web, machine learning &amp; security &nbsp;·&nbsp; Hyderabad, India
-</p>
+<img src="github-header.png" width="100%" alt="Pavan Manideep Reddy: Django back ends and the ML models behind them. NutriPlan, Fetal Brain Age, Cold Call Screen and EventHub, all live.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pavan-manideep-reddy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
