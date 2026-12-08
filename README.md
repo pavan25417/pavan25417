@@ -1,17 +1,17 @@
 <h1 align="center">Pavan Manideep Reddy</h1>
 
 <p align="center">
-  Django developer and ML engineer &nbsp;·&nbsp; B.Tech CSE (Information Security), VIT Vellore &nbsp;·&nbsp; Hyderabad, India
+  Software engineer &nbsp;·&nbsp; B.Tech CSE (Information Security), VIT Vellore &nbsp;·&nbsp; Hyderabad, India
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pavan-manideep-reddy/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Open_to-Django_%26_AI%2FML_roles-2EA44F?style=flat-square" alt="Open to Django and AI/ML roles">
+  <img src="https://img.shields.io/badge/Open_to-Software_engineering_roles-2EA44F?style=flat-square" alt="Open to software engineering roles">
 </p>
 
 ---
 
-I build Django back ends and put machine-learning models behind them. Every project below is live: open the link and use it.
+I like building things end to end: web apps, back-end APIs, machine-learning models, and the work of making them secure and getting them online. Every project below is live: open the link and use it.
 
 ### Projects
 
@@ -28,22 +28,14 @@ I build Django back ends and put machine-learning models behind them. Every proj
 IEEE AIBThings 2026 · [DOI: 10.1109/AIBThings71029.2026.11771224](https://doi.org/10.1109/AIBThings71029.2026.11771224)
 Co-author, joint work with Rochester Institute of Technology. Compared LSTM and Transformer models for malware detection on EMBER-2018 (about 1.1 million Windows executables).
 
-### Smaller tools
+### Tech I work with
 
-| Project | What it does | Stack |
-|:--|:--|:--|
-| [ssh-bruteforce-detector](https://github.com/pavan25417/ssh-bruteforce-detector) | Flags brute-force attacks and logins that succeed after repeated failures in Linux auth logs | Python |
-| [port-scanner](https://github.com/pavan25417/port-scanner) | Multithreaded TCP scanner with banner grabbing and risky-service warnings | Python |
-| [breach-checker](https://github.com/pavan25417/breach-checker) | Checks a password against Have I Been Pwned without sending the password anywhere | Python |
-| [clara-agent-automation](https://github.com/pavan25417/clara-agent-automation) | Turns call transcripts into a versioned AI voice-agent configuration | Python |
-
-### Skills
-
-**Languages:** Python, Java, JavaScript, SQL
-**Back end and web:** Django, Django REST Framework, FastAPI, Node.js, Express, React, PHP
-**Machine learning:** scikit-learn, PyTorch, TensorFlow, ONNX Runtime, OpenCV, Pandas, NumPy
-**Databases:** PostgreSQL, MySQL, MongoDB, Firebase, Supabase
-**Deploying:** Docker, Git, Render, Vercel, Hugging Face Hub
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,django,fastapi,nodejs,express,react,php&perline=9" alt="Languages and frameworks">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,firebase,supabase,docker,git,linux,vercel&perline=13" alt="ML, databases and tools">
+</p>
 
 ### Certifications
 
