@@ -1,4 +1,4 @@
-<h1 align="center">Pavan Manideep Reddy</h1>
+<h1 align="center">Pavan Manideep Reddy B</h1>
 
 <p align="center">
   Software engineer &nbsp;·&nbsp; web, machine learning &amp; security &nbsp;·&nbsp; Hyderabad, India
