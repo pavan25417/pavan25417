@@ -28,7 +28,7 @@ I build Django back ends and put machine-learning models behind them. Every proj
 IEEE AIBThings 2026 · [DOI: 10.1109/AIBThings71029.2026.11771224](https://doi.org/10.1109/AIBThings71029.2026.11771224)
 Co-author, joint work with Rochester Institute of Technology. Compared LSTM and Transformer models for malware detection on EMBER-2018 (about 1.1 million Windows executables).
 
-### Smaller tools
+### More projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
@@ -37,13 +37,14 @@ Co-author, joint work with Rochester Institute of Technology. Compared LSTM and 
 | [breach-checker](https://github.com/pavan25417/breach-checker) | Checks a password against Have I Been Pwned without sending the password anywhere | Python |
 | [clara-agent-automation](https://github.com/pavan25417/clara-agent-automation) | Turns call transcripts into a versioned AI voice-agent configuration | Python |
 
-### Skills
+### Tech I work with
 
-**Languages:** Python, Java, JavaScript, SQL
-**Back end and web:** Django, Django REST Framework, FastAPI, Node.js, Express, React, PHP
-**Machine learning:** scikit-learn, PyTorch, TensorFlow, ONNX Runtime, OpenCV, Pandas, NumPy
-**Databases:** PostgreSQL, MySQL, MongoDB, Firebase, Supabase
-**Deploying:** Docker, Git, Render, Vercel, Hugging Face Hub
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,django,fastapi,nodejs,express,react,php&perline=9" alt="Languages and frameworks">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mysql,mongodb,firebase,supabase,docker,git,linux,vercel&perline=13" alt="ML, databases and tools">
+</p>
 
 ### Certifications
 
